@@ -1,0 +1,44 @@
+
+.card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card-header {
+  background: #3f51b5;
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+  padding: 15px;
+  text-align: center;
+}
+
+.card-body {
+  min-height: 120px;
+  padding: 20px;
+  font-size: 15px;
+  color: #555;
+  line-height: 1.6;
+}
+
+.card-footer {
+  background: #f8f9fa;
+  padding: 15px;
+}
+
+button {
+  transition: transform 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
